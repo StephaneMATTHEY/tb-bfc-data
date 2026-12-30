@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "engineVersion": "tb-bfc-server/3.0",
-  "runId": "4f6edf65-c63b-4918-b8f5-8e7c4e355dbb",
-  "startedAt": "2026-12-30T07:17:56Z",
-  "completedAt": "2026-12-30T07:24:00Z",
+  "runId": "28a1d940-c704-46dd-bb02-bba23609637e",
+  "startedAt": "2026-12-30T13:18:51Z",
+  "completedAt": "2026-12-30T13:25:37Z",
   "status": "succeeded",
-  "generatedAt": "2026-12-30T07:24:00Z",
-  "sha256": "25bac461a222e23c732d73103ac830a3eee6192a5f553832e6f305c34fe0b0f5",
+  "generatedAt": "2026-12-30T13:25:37Z",
+  "sha256": "446030609020749462996c41bd9511b0ae3ce9dfac2c10a5040454777d15a52f",
   "seriesCount": 438,
-  "observationCount": 50780,
+  "observationCount": 50782,
   "budgetDocumentCount": 65,
   "budgetVoteCount": 7,
   "publicationEventCount": 58,
-  "pollCount": 313,
+  "pollCount": 314,
   "sourceRuns": [
     {
       "sourceId": "ubs-global-wealth-report-2026",
@@ -36,7 +36,7 @@
       "connector": "bdf_failures_count",
       "outcome": "succeeded",
       "itemCount": 830,
-      "sourceCheckedAt": "2026-12-30T07:18:09Z"
+      "sourceCheckedAt": "2026-12-30T13:18:59Z"
     },
     {
       "sourceId": "bdf-webstat-failures",
@@ -44,7 +44,7 @@
       "connector": "bdf_failures_index",
       "outcome": "succeeded",
       "itemCount": 830,
-      "sourceCheckedAt": "2026-12-30T07:18:09Z"
+      "sourceCheckedAt": "2026-12-30T13:18:59Z"
     },
     {
       "sourceId": "ofgl-regions-consolidated",
@@ -52,7 +52,7 @@
       "connector": "ofgl_region_accounts",
       "outcome": "succeeded",
       "itemCount": 8,
-      "sourceCheckedAt": "2026-12-30T07:18:09Z"
+      "sourceCheckedAt": "2026-12-30T13:19:01Z"
     },
     {
       "sourceId": "ofgl-regions-consolidated",
@@ -60,7 +60,7 @@
       "connector": "ofgl_region_accounts",
       "outcome": "succeeded",
       "itemCount": 8,
-      "sourceCheckedAt": "2026-12-30T07:18:09Z"
+      "sourceCheckedAt": "2026-12-30T13:19:02Z"
     },
     {
       "sourceId": "ofgl-regions-consolidated",
@@ -68,7 +68,7 @@
       "connector": "ofgl_region_accounts",
       "outcome": "succeeded",
       "itemCount": 8,
-      "sourceCheckedAt": "2026-12-30T07:18:10Z"
+      "sourceCheckedAt": "2026-12-30T13:19:03Z"
     },
     {
       "sourceId": "ofgl-regions-consolidated",
@@ -76,7 +76,7 @@
       "connector": "ofgl_region_accounts",
       "outcome": "succeeded",
       "itemCount": 8,
-      "sourceCheckedAt": "2026-12-30T07:18:10Z"
+      "sourceCheckedAt": "2026-12-30T13:19:05Z"
     },
     {
       "sourceId": "ofgl-regions-consolidated",
@@ -84,7 +84,7 @@
       "connector": "ofgl_region_accounts",
       "outcome": "succeeded",
       "itemCount": 8,
-      "sourceCheckedAt": "2026-12-30T07:18:11Z"
+      "sourceCheckedAt": "2026-12-30T13:19:06Z"
     },
     {
       "sourceId": "ofgl-regions-consolidated",
@@ -92,7 +92,7 @@
       "connector": "ofgl_region_accounts",
       "outcome": "succeeded",
       "itemCount": 8,
-      "sourceCheckedAt": "2026-12-30T07:18:11Z"
+      "sourceCheckedAt": "2026-12-30T13:19:08Z"
     },
     {
       "sourceId": "ofgl-regions-consolidated",
@@ -100,7 +100,7 @@
       "connector": "ofgl_region_accounts",
       "outcome": "succeeded",
       "itemCount": 8,
-      "sourceCheckedAt": "2026-12-30T07:18:12Z"
+      "sourceCheckedAt": "2026-12-30T13:19:09Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -108,7 +108,7 @@
       "connector": "ofgl_region_benchmark",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:13Z"
+      "sourceCheckedAt": "2026-12-30T13:19:11Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -116,7 +116,7 @@
       "connector": "ofgl_region_benchmark",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:13Z"
+      "sourceCheckedAt": "2026-12-30T13:19:13Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -124,7 +124,7 @@
       "connector": "ofgl_region_benchmark",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:14Z"
+      "sourceCheckedAt": "2026-12-30T13:19:16Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -132,7 +132,7 @@
       "connector": "ofgl_region_benchmark",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:15Z"
+      "sourceCheckedAt": "2026-12-30T13:19:19Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -140,7 +140,7 @@
       "connector": "ofgl_region_benchmark",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:16Z"
+      "sourceCheckedAt": "2026-12-30T13:19:21Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -148,7 +148,7 @@
       "connector": "ofgl_region_benchmark",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:17Z"
+      "sourceCheckedAt": "2026-12-30T13:19:23Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -156,7 +156,7 @@
       "connector": "ofgl_region_benchmark",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:17Z"
+      "sourceCheckedAt": "2026-12-30T13:19:25Z"
     },
     {
       "sourceId": "insee-prices-011814133",
@@ -164,7 +164,7 @@
       "connector": "insee_sdmx",
       "outcome": "succeeded",
       "itemCount": 35,
-      "sourceCheckedAt": "2026-12-30T07:18:18Z"
+      "sourceCheckedAt": "2026-12-30T13:19:25Z"
     },
     {
       "sourceId": "insee-prices-011814630",
@@ -172,7 +172,7 @@
       "connector": "insee_sdmx",
       "outcome": "succeeded",
       "itemCount": 95,
-      "sourceCheckedAt": "2026-12-30T07:18:18Z"
+      "sourceCheckedAt": "2026-12-30T13:19:25Z"
     },
     {
       "sourceId": "insee-prices-011813717",
@@ -180,7 +180,7 @@
       "connector": "insee_sdmx",
       "outcome": "succeeded",
       "itemCount": 35,
-      "sourceCheckedAt": "2026-12-30T07:18:18Z"
+      "sourceCheckedAt": "2026-12-30T13:19:25Z"
     },
     {
       "sourceId": "insee-prices-011813864",
@@ -188,7 +188,7 @@
       "connector": "insee_sdmx",
       "outcome": "succeeded",
       "itemCount": 35,
-      "sourceCheckedAt": "2026-12-30T07:18:18Z"
+      "sourceCheckedAt": "2026-12-30T13:19:25Z"
     },
     {
       "sourceId": "insee-prices-011815623",
@@ -196,7 +196,7 @@
       "connector": "insee_sdmx",
       "outcome": "succeeded",
       "itemCount": 35,
-      "sourceCheckedAt": "2026-12-30T07:18:18Z"
+      "sourceCheckedAt": "2026-12-30T13:19:26Z"
     },
     {
       "sourceId": "insee-prices-011813906",
@@ -204,7 +204,7 @@
       "connector": "insee_sdmx",
       "outcome": "succeeded",
       "itemCount": 35,
-      "sourceCheckedAt": "2026-12-30T07:18:18Z"
+      "sourceCheckedAt": "2026-12-30T13:19:26Z"
     },
     {
       "sourceId": "insee-localised-unemployment",
@@ -212,7 +212,7 @@
       "connector": "insee_unemployment_html",
       "outcome": "succeeded",
       "itemCount": 1122,
-      "sourceCheckedAt": "2026-12-30T07:18:26Z"
+      "sourceCheckedAt": "2026-12-30T13:19:26Z"
     },
     {
       "sourceId": "insee-regional-salaried-employment",
@@ -220,7 +220,7 @@
       "connector": "insee_regional_employment_html",
       "outcome": "succeeded",
       "itemCount": 30,
-      "sourceCheckedAt": "2026-12-30T07:18:29Z"
+      "sourceCheckedAt": "2026-12-30T13:19:27Z"
     },
     {
       "sourceId": "insee-jobseekers-france-travail",
@@ -228,7 +228,7 @@
       "connector": "insee_jobseekers_html",
       "outcome": "succeeded",
       "itemCount": 6,
-      "sourceCheckedAt": "2026-12-30T07:18:33Z"
+      "sourceCheckedAt": "2026-12-30T13:19:27Z"
     },
     {
       "sourceId": "insee-jobseekers-france-travail",
@@ -236,7 +236,7 @@
       "connector": "insee_jobseekers_html",
       "outcome": "succeeded",
       "itemCount": 56,
-      "sourceCheckedAt": "2026-12-30T07:18:33Z"
+      "sourceCheckedAt": "2026-12-30T13:19:27Z"
     },
     {
       "sourceId": "insee-france-travail-job-offers",
@@ -244,7 +244,7 @@
       "connector": "insee_jobseekers_html",
       "outcome": "succeeded",
       "itemCount": 30,
-      "sourceCheckedAt": "2026-12-30T07:18:33Z"
+      "sourceCheckedAt": "2026-12-30T13:19:27Z"
     },
     {
       "sourceId": "insee-france-travail-job-offers",
@@ -252,7 +252,7 @@
       "connector": "insee_jobseekers_html",
       "outcome": "succeeded",
       "itemCount": 56,
-      "sourceCheckedAt": "2026-12-30T07:18:33Z"
+      "sourceCheckedAt": "2026-12-30T13:19:27Z"
     },
     {
       "sourceId": "drees-cnaf-ministere-rsa-bareme",
@@ -260,7 +260,7 @@
       "connector": "caf_rsa_bareme",
       "outcome": "succeeded",
       "itemCount": 18,
-      "sourceCheckedAt": "2026-12-30T07:18:33Z"
+      "sourceCheckedAt": "2026-12-30T13:19:28Z"
     },
     {
       "sourceId": "insee-cnaf-msa-social-benefits",
@@ -268,7 +268,7 @@
       "connector": "insee_social_benefits_html",
       "outcome": "succeeded",
       "itemCount": 30,
-      "sourceCheckedAt": "2026-12-30T07:18:33Z"
+      "sourceCheckedAt": "2026-12-30T13:19:28Z"
     },
     {
       "sourceId": "insee-cnaf-msa-social-benefits",
@@ -276,7 +276,7 @@
       "connector": "insee_social_benefits_html",
       "outcome": "succeeded",
       "itemCount": 164,
-      "sourceCheckedAt": "2026-12-30T07:18:33Z"
+      "sourceCheckedAt": "2026-12-30T13:19:28Z"
     },
     {
       "sourceId": "insee-cnaf-msa-social-benefits",
@@ -284,7 +284,7 @@
       "connector": "insee_social_benefits_html",
       "outcome": "succeeded",
       "itemCount": 30,
-      "sourceCheckedAt": "2026-12-30T07:18:33Z"
+      "sourceCheckedAt": "2026-12-30T13:19:28Z"
     },
     {
       "sourceId": "insee-cnaf-msa-social-benefits",
@@ -292,7 +292,7 @@
       "connector": "insee_social_benefits_html",
       "outcome": "succeeded",
       "itemCount": 164,
-      "sourceCheckedAt": "2026-12-30T07:18:33Z"
+      "sourceCheckedAt": "2026-12-30T13:19:28Z"
     },
     {
       "sourceId": "insee-poverty",
@@ -300,7 +300,7 @@
       "connector": "insee_poverty_xlsx",
       "outcome": "succeeded",
       "itemCount": 5,
-      "sourceCheckedAt": "2026-12-30T07:18:41Z"
+      "sourceCheckedAt": "2026-12-30T13:19:28Z"
     },
     {
       "sourceId": "insee-smic-000822484",
@@ -308,7 +308,7 @@
       "connector": "insee_sdmx",
       "outcome": "succeeded",
       "itemCount": 96,
-      "sourceCheckedAt": "2026-12-30T07:18:41Z"
+      "sourceCheckedAt": "2026-12-30T13:19:29Z"
     },
     {
       "sourceId": "insee-smic-000879877",
@@ -316,7 +316,7 @@
       "connector": "insee_sdmx",
       "outcome": "succeeded",
       "itemCount": 96,
-      "sourceCheckedAt": "2026-12-30T07:18:41Z"
+      "sourceCheckedAt": "2026-12-30T13:19:29Z"
     },
     {
       "sourceId": "insee-smic-000879878",
@@ -324,7 +324,7 @@
       "connector": "insee_sdmx",
       "outcome": "succeeded",
       "itemCount": 96,
-      "sourceCheckedAt": "2026-12-30T07:18:41Z"
+      "sourceCheckedAt": "2026-12-30T13:19:29Z"
     },
     {
       "sourceId": "service-public-minimum-traitement",
@@ -332,7 +332,7 @@
       "connector": "public_service_minimum",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:18:42Z"
+      "sourceCheckedAt": "2026-12-30T13:19:29Z"
     },
     {
       "sourceId": "service-public-minimum-traitement",
@@ -340,7 +340,7 @@
       "connector": "public_service_minimum",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:18:42Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-regions",
@@ -348,7 +348,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:18:45Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-regions",
@@ -356,7 +356,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:18:45Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-regions",
@@ -364,7 +364,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:18:45Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-regions",
@@ -372,7 +372,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:18:45Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-regions",
@@ -380,7 +380,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:18:45Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-regions",
@@ -388,7 +388,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:18:45Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-regions",
@@ -396,7 +396,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:18:45Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-regions",
@@ -404,7 +404,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:18:45Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-distribution",
@@ -412,7 +412,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:18:49Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-distribution",
@@ -420,7 +420,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:18:49Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-distribution",
@@ -428,7 +428,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:18:49Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-distribution",
@@ -436,7 +436,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:18:49Z"
+      "sourceCheckedAt": "2026-12-30T13:19:30Z"
     },
     {
       "sourceId": "insee-private-pay-long-distribution",
@@ -444,7 +444,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 28,
-      "sourceCheckedAt": "2026-12-30T07:18:56Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-private-pay-long-distribution",
@@ -452,7 +452,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 28,
-      "sourceCheckedAt": "2026-12-30T07:18:56Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-private-pay-long-distribution",
@@ -460,7 +460,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 28,
-      "sourceCheckedAt": "2026-12-30T07:18:56Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-private-pay-long-distribution",
@@ -468,7 +468,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 28,
-      "sourceCheckedAt": "2026-12-30T07:18:56Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-private-pay-distribution",
@@ -476,7 +476,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 29,
-      "sourceCheckedAt": "2026-12-30T07:18:56Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-private-pay-distribution",
@@ -484,7 +484,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 29,
-      "sourceCheckedAt": "2026-12-30T07:18:56Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-private-pay-distribution",
@@ -492,7 +492,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 29,
-      "sourceCheckedAt": "2026-12-30T07:18:56Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-private-pay-distribution",
@@ -500,7 +500,7 @@
       "connector": "insee_private_pay",
       "outcome": "succeeded",
       "itemCount": 29,
-      "sourceCheckedAt": "2026-12-30T07:18:56Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-private-average-pay-real",
@@ -508,7 +508,7 @@
       "connector": "insee_private_average_real",
       "outcome": "succeeded",
       "itemCount": 12,
-      "sourceCheckedAt": "2026-12-30T07:19:00Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-fpt-pay-distribution",
@@ -516,7 +516,7 @@
       "connector": "insee_fpt_pay",
       "outcome": "succeeded",
       "itemCount": 15,
-      "sourceCheckedAt": "2026-12-30T07:19:03Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-fpt-pay-distribution",
@@ -524,7 +524,7 @@
       "connector": "insee_fpt_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:19:03Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-fpt-pay-distribution",
@@ -532,7 +532,7 @@
       "connector": "insee_fpt_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:19:03Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-fpt-pay-distribution",
@@ -540,7 +540,7 @@
       "connector": "insee_fpt_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:19:03Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-fpt-pay-distribution",
@@ -548,7 +548,7 @@
       "connector": "insee_fpt_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:19:03Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-fpt-pay-distribution",
@@ -556,7 +556,7 @@
       "connector": "insee_fpt_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:19:03Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-fpt-pay-distribution",
@@ -564,7 +564,7 @@
       "connector": "insee_fpt_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:19:03Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-fpt-pay-distribution",
@@ -572,7 +572,7 @@
       "connector": "insee_fpt_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:19:03Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-fpt-pay-distribution",
@@ -580,7 +580,7 @@
       "connector": "insee_fpt_pay",
       "outcome": "succeeded",
       "itemCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:19:03Z"
+      "sourceCheckedAt": "2026-12-30T13:19:31Z"
     },
     {
       "sourceId": "insee-regional-gdp",
@@ -588,7 +588,7 @@
       "connector": "insee_regional_gdp_xlsx",
       "outcome": "succeeded",
       "itemCount": 614,
-      "sourceCheckedAt": "2026-12-30T07:19:10Z"
+      "sourceCheckedAt": "2026-12-30T13:19:32Z"
     },
     {
       "sourceId": "insee-regional-gdp",
@@ -596,7 +596,7 @@
       "connector": "insee_regional_gdp_xlsx",
       "outcome": "succeeded",
       "itemCount": 614,
-      "sourceCheckedAt": "2026-12-30T07:19:10Z"
+      "sourceCheckedAt": "2026-12-30T13:19:32Z"
     },
     {
       "sourceId": "insee-regional-gdp",
@@ -604,7 +604,7 @@
       "connector": "insee_regional_gdp_xlsx",
       "outcome": "succeeded",
       "itemCount": 595,
-      "sourceCheckedAt": "2026-12-30T07:19:10Z"
+      "sourceCheckedAt": "2026-12-30T13:19:32Z"
     },
     {
       "sourceId": "insee-regional-gdp",
@@ -612,7 +612,7 @@
       "connector": "insee_regional_gdp_xlsx",
       "outcome": "succeeded",
       "itemCount": 600,
-      "sourceCheckedAt": "2026-12-30T07:19:10Z"
+      "sourceCheckedAt": "2026-12-30T13:19:32Z"
     },
     {
       "sourceId": "insee-regional-gdp",
@@ -620,7 +620,7 @@
       "connector": "insee_regional_gdp_xlsx",
       "outcome": "succeeded",
       "itemCount": 601,
-      "sourceCheckedAt": "2026-12-30T07:19:10Z"
+      "sourceCheckedAt": "2026-12-30T13:19:32Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -628,7 +628,7 @@
       "connector": "derived_regional_benchmark_ratio",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:17Z"
+      "sourceCheckedAt": "2026-12-30T13:19:23Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -636,7 +636,7 @@
       "connector": "derived_regional_benchmark_ratio",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:14Z"
+      "sourceCheckedAt": "2026-12-30T13:19:16Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -644,7 +644,7 @@
       "connector": "derived_regional_benchmark_ratio",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:17Z"
+      "sourceCheckedAt": "2026-12-30T13:19:25Z"
     },
     {
       "sourceId": "ofgl-regions-benchmark-2012-2025",
@@ -652,7 +652,7 @@
       "connector": "derived_regional_benchmark_ratio",
       "outcome": "succeeded",
       "itemCount": 182,
-      "sourceCheckedAt": "2026-12-30T07:18:13Z"
+      "sourceCheckedAt": "2026-12-30T13:19:11Z"
     },
     {
       "sourceId": "insee-smic-real-011814630",
@@ -660,7 +660,7 @@
       "connector": "derived_real_smic_index",
       "outcome": "succeeded",
       "itemCount": 95,
-      "sourceCheckedAt": "2026-12-30T07:18:41Z"
+      "sourceCheckedAt": "2026-12-30T13:19:29Z"
     },
     {
       "sourceId": "region-bfc-rsu",
@@ -669,7 +669,7 @@
       "outcome": "succeeded",
       "itemCount": 66,
       "seriesCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:19:11Z"
+      "sourceCheckedAt": "2026-12-30T13:19:32Z"
     },
     {
       "sourceId": "dreets-bfc-labor-fragility",
@@ -678,7 +678,7 @@
       "outcome": "retained_after_source_failure",
       "itemCount": 24,
       "seriesCount": 22,
-      "sourceCheckedAt": "2026-12-30T07:19:18Z",
+      "sourceCheckedAt": "2026-12-30T13:19:38Z",
       "errorType": "ValueError"
     },
     {
@@ -688,7 +688,7 @@
       "outcome": "succeeded",
       "itemCount": 26,
       "seriesCount": 4,
-      "sourceCheckedAt": "2026-12-30T07:19:18Z"
+      "sourceCheckedAt": "2026-12-30T13:19:38Z"
     },
     {
       "sourceId": "dares-jobseeker-categories",
@@ -697,7 +697,7 @@
       "outcome": "succeeded",
       "itemCount": 1680,
       "seriesCount": 6,
-      "sourceCheckedAt": "2026-12-30T07:19:26Z"
+      "sourceCheckedAt": "2026-12-30T13:20:23Z"
     },
     {
       "sourceId": "insee-regional-employment-structure",
@@ -706,7 +706,7 @@
       "outcome": "succeeded",
       "itemCount": 168,
       "seriesCount": 5,
-      "sourceCheckedAt": "2026-12-30T07:19:30Z"
+      "sourceCheckedAt": "2026-12-30T13:20:23Z"
     },
     {
       "sourceId": "insee-side-business-creations",
@@ -715,7 +715,7 @@
       "outcome": "succeeded",
       "itemCount": 840,
       "seriesCount": 6,
-      "sourceCheckedAt": "2026-12-30T07:19:36Z"
+      "sourceCheckedAt": "2026-12-30T13:20:25Z"
     },
     {
       "sourceId": "insee-annual-local-employment-sectors",
@@ -724,7 +724,7 @@
       "outcome": "succeeded",
       "itemCount": 3240,
       "seriesCount": 9,
-      "sourceCheckedAt": "2026-12-30T07:19:43Z"
+      "sourceCheckedAt": "2026-12-30T13:20:26Z"
     },
     {
       "sourceId": "insee-private-net-hourly-pay-professions",
@@ -733,7 +733,7 @@
       "outcome": "succeeded",
       "itemCount": 250,
       "seriesCount": 5,
-      "sourceCheckedAt": "2026-12-30T07:20:06Z"
+      "sourceCheckedAt": "2026-12-30T13:20:30Z"
     },
     {
       "sourceId": "insee-private-gross-hourly-pay-sectors",
@@ -742,7 +742,7 @@
       "outcome": "succeeded",
       "itemCount": 50,
       "seriesCount": 5,
-      "sourceCheckedAt": "2026-12-30T07:20:13Z"
+      "sourceCheckedAt": "2026-12-30T13:20:31Z"
     },
     {
       "sourceId": "open-urssaf-private-ppv",
@@ -751,7 +751,7 @@
       "outcome": "succeeded",
       "itemCount": 578,
       "seriesCount": 29,
-      "sourceCheckedAt": "2026-12-30T07:20:15Z"
+      "sourceCheckedAt": "2026-12-30T13:20:36Z"
     },
     {
       "sourceId": "open-urssaf-private-payroll-partial-activity",
@@ -760,7 +760,7 @@
       "outcome": "succeeded",
       "itemCount": 9234,
       "seriesCount": 5,
-      "sourceCheckedAt": "2026-12-30T07:20:20Z"
+      "sourceCheckedAt": "2026-12-30T13:21:10Z"
     },
     {
       "sourceId": "open-urssaf-private-household-employment",
@@ -769,7 +769,7 @@
       "outcome": "succeeded",
       "itemCount": 8100,
       "seriesCount": 5,
-      "sourceCheckedAt": "2026-12-30T07:20:24Z"
+      "sourceCheckedAt": "2026-12-30T13:21:16Z"
     },
     {
       "sourceId": "dgfip-ircom-2020-2024",
@@ -778,7 +778,7 @@
       "outcome": "succeeded",
       "itemCount": 550,
       "seriesCount": 11,
-      "sourceCheckedAt": "2026-12-30T07:20:33Z"
+      "sourceCheckedAt": "2026-12-30T13:21:21Z"
     },
     {
       "sourceId": "dares-poem-apprenticeship",
@@ -787,7 +787,7 @@
       "outcome": "succeeded",
       "itemCount": 2040,
       "seriesCount": 4,
-      "sourceCheckedAt": "2026-12-30T07:20:33Z"
+      "sourceCheckedAt": "2026-12-30T13:21:21Z"
     },
     {
       "sourceId": "depp-school-teachers",
@@ -796,7 +796,7 @@
       "outcome": "succeeded",
       "itemCount": 60,
       "seriesCount": 3,
-      "sourceCheckedAt": "2026-12-30T07:20:35Z"
+      "sourceCheckedAt": "2026-12-30T13:21:22Z"
     },
     {
       "sourceId": "caf-benefits-departmental-2016-2025",
@@ -805,16 +805,16 @@
       "outcome": "succeeded",
       "itemCount": 400,
       "seriesCount": 4,
-      "sourceCheckedAt": "2026-12-30T07:20:39Z"
+      "sourceCheckedAt": "2026-12-30T13:22:11Z"
     },
     {
       "sourceId": "dares-jobseeker-training",
       "seriesId": "dares-jobseeker-training",
       "connector": "dares_jobseeker_training",
       "outcome": "succeeded",
-      "itemCount": 494,
+      "itemCount": 496,
       "seriesCount": 2,
-      "sourceCheckedAt": "2026-12-30T07:20:41Z"
+      "sourceCheckedAt": "2026-12-30T13:22:20Z"
     },
     {
       "sourceId": "france-travail-data-emploi-training",
@@ -823,7 +823,7 @@
       "outcome": "succeeded",
       "itemCount": 20,
       "seriesCount": 2,
-      "sourceCheckedAt": "2026-12-30T07:20:41Z"
+      "sourceCheckedAt": "2026-12-30T13:22:20Z"
     },
     {
       "sourceId": "depp-baccalaureate-results",
@@ -832,7 +832,7 @@
       "outcome": "succeeded",
       "itemCount": 270,
       "seriesCount": 9,
-      "sourceCheckedAt": "2026-12-30T07:21:06Z"
+      "sourceCheckedAt": "2026-12-30T13:22:47Z"
     },
     {
       "sourceId": "insee-territory-comparator",
@@ -841,7 +841,7 @@
       "outcome": "succeeded",
       "itemCount": 240,
       "seriesCount": 24,
-      "sourceCheckedAt": "2026-12-30T07:21:49Z"
+      "sourceCheckedAt": "2026-12-30T13:22:54Z"
     },
     {
       "sourceId": "insee-department-regional-demography-history",
@@ -850,7 +850,7 @@
       "outcome": "succeeded",
       "itemCount": 1080,
       "seriesCount": 9,
-      "sourceCheckedAt": "2026-12-30T07:22:00Z"
+      "sourceCheckedAt": "2026-12-30T13:22:55Z"
     },
     {
       "sourceId": "insee-population-age-comparison",
@@ -859,7 +859,7 @@
       "outcome": "succeeded",
       "itemCount": 216,
       "seriesCount": 8,
-      "sourceCheckedAt": "2026-12-30T07:22:04Z"
+      "sourceCheckedAt": "2026-12-30T13:22:56Z"
     },
     {
       "sourceId": "insee-social-structure-comparison",
@@ -868,7 +868,7 @@
       "outcome": "succeeded",
       "itemCount": 984,
       "seriesCount": 20,
-      "sourceCheckedAt": "2026-12-30T07:22:11Z"
+      "sourceCheckedAt": "2026-12-30T13:22:57Z"
     },
     {
       "sourceId": "mesr-higher-education-enrolment",
@@ -877,7 +877,7 @@
       "outcome": "succeeded",
       "itemCount": 1350,
       "seriesCount": 2,
-      "sourceCheckedAt": "2026-12-30T07:22:20Z"
+      "sourceCheckedAt": "2026-12-30T13:24:30Z"
     },
     {
       "sourceId": "ameli-liberal-health-professionals",
@@ -886,7 +886,7 @@
       "outcome": "succeeded",
       "itemCount": 5184,
       "seriesCount": 12,
-      "sourceCheckedAt": "2026-12-30T07:22:27Z"
+      "sourceCheckedAt": "2026-12-30T13:24:54Z"
     },
     {
       "sourceId": "ameli-access-to-care-ald",
@@ -895,7 +895,7 @@
       "outcome": "succeeded",
       "itemCount": 216,
       "seriesCount": 1,
-      "sourceCheckedAt": "2026-12-30T07:22:29Z"
+      "sourceCheckedAt": "2026-12-30T13:24:55Z"
     },
     {
       "sourceId": "ameli-pathology-map",
@@ -904,7 +904,7 @@
       "outcome": "succeeded",
       "itemCount": 1600,
       "seriesCount": 16,
-      "sourceCheckedAt": "2026-12-30T07:22:32Z"
+      "sourceCheckedAt": "2026-12-30T13:25:04Z"
     },
     {
       "sourceId": "france-travail-bmo",
@@ -913,7 +913,7 @@
       "outcome": "succeeded",
       "itemCount": 360,
       "seriesCount": 18,
-      "sourceCheckedAt": "2026-12-30T07:22:39Z"
+      "sourceCheckedAt": "2026-12-30T13:25:09Z"
     },
     {
       "sourceId": "official-publication-calendars",
@@ -921,18 +921,18 @@
       "connector": "official_and_expected_publication_calendar",
       "outcome": "succeeded",
       "itemCount": 58,
-      "sourceCheckedAt": "2026-12-30T07:22:50Z"
+      "sourceCheckedAt": "2026-12-30T13:25:12Z"
     },
     {
       "sourceId": "commission-sondages-and-reviewed-studies",
       "seriesId": "public-polls",
       "connector": "commission_sondages_registry",
       "outcome": "succeeded",
-      "itemCount": 313,
+      "itemCount": 314,
       "seriesCount": 0,
       "structuredResultPollCount": 11,
       "publisherFeedFailureCount": 0,
-      "sourceCheckedAt": "2026-12-30T07:22:53Z"
+      "sourceCheckedAt": "2026-12-30T13:25:15Z"
     },
     {
       "sourceId": "insee-poverty-essentials",
@@ -940,7 +940,7 @@
       "connector": "insee_poverty_essentials",
       "outcome": "succeeded",
       "itemCount": 39,
-      "sourceCheckedAt": "2026-12-30T07:22:57Z",
+      "sourceCheckedAt": "2026-12-30T13:25:15Z",
       "publishedAt": "2026-07-09T00:00:00Z"
     },
     {
@@ -950,7 +950,7 @@
       "outcome": "succeeded",
       "itemCount": 525,
       "seriesCount": 36,
-      "sourceCheckedAt": "2026-12-30T07:23:27Z"
+      "sourceCheckedAt": "2026-12-30T13:25:22Z"
     },
     {
       "sourceId": "insee-wealth-concentration",
@@ -959,7 +959,7 @@
       "outcome": "succeeded",
       "itemCount": 36,
       "seriesCount": 12,
-      "sourceCheckedAt": "2026-12-30T07:23:37Z"
+      "sourceCheckedAt": "2026-12-30T13:25:24Z"
     },
     {
       "sourceId": "dgfip-ifi-national-2018-2025",
@@ -968,7 +968,7 @@
       "outcome": "succeeded",
       "itemCount": 80,
       "seriesCount": 7,
-      "sourceCheckedAt": "2026-12-30T07:23:42Z"
+      "sourceCheckedAt": "2026-12-30T13:25:27Z"
     },
     {
       "sourceId": "wegtultrarich-2026.07",
@@ -977,7 +977,7 @@
       "outcome": "succeeded",
       "itemCount": 10,
       "seriesCount": 2,
-      "sourceCheckedAt": "2026-12-30T07:23:42Z"
+      "sourceCheckedAt": "2026-12-30T13:25:27Z"
     },
     {
       "sourceId": "eurostat-minimum-wages",
@@ -985,7 +985,7 @@
       "connector": "eurostat_minimum_wages",
       "outcome": "succeeded",
       "itemCount": 940,
-      "sourceCheckedAt": "2026-12-30T07:23:42Z"
+      "sourceCheckedAt": "2026-12-30T13:25:28Z"
     },
     {
       "sourceId": "eurostat-macro",
@@ -994,7 +994,7 @@
       "outcome": "succeeded",
       "itemCount": 547,
       "seriesCount": 3,
-      "sourceCheckedAt": "2026-12-30T07:23:43Z"
+      "sourceCheckedAt": "2026-12-30T13:25:28Z"
     },
     {
       "sourceId": "region-bfc-budget-policies-2024-2026",
@@ -1003,7 +1003,7 @@
       "outcome": "succeeded",
       "itemCount": 72,
       "seriesCount": 24,
-      "sourceCheckedAt": "2026-12-30T07:23:44Z"
+      "sourceCheckedAt": "2026-12-30T13:25:29Z"
     },
     {
       "sourceId": "region-bfc-subsidy-conventions",
@@ -1015,7 +1015,7 @@
       "recordCount": 1708,
       "excludedMissingDateCount": 1040,
       "excludedFutureDateCount": 5,
-      "sourceCheckedAt": "2026-12-30T07:23:44Z"
+      "sourceCheckedAt": "2026-12-30T13:25:30Z"
     },
     {
       "sourceId": "region-bfc-budget-documents",
@@ -1023,7 +1023,7 @@
       "connector": "region_budget_documents",
       "outcome": "succeeded",
       "itemCount": 31,
-      "sourceCheckedAt": "2026-12-30T07:23:47Z"
+      "sourceCheckedAt": "2026-12-30T13:25:32Z"
     },
     {
       "sourceId": "ceser-bfc-budget-opinions",
@@ -1031,7 +1031,7 @@
       "connector": "ceser_budget_opinions",
       "outcome": "succeeded",
       "itemCount": 34,
-      "sourceCheckedAt": "2026-12-30T07:23:49Z"
+      "sourceCheckedAt": "2026-12-30T13:25:33Z"
     },
     {
       "sourceId": "region-bfc-budget-votes",
@@ -1041,205 +1041,7 @@
       "itemCount": 7,
       "attemptedCount": 11,
       "failedCount": 4,
-      "sourceCheckedAt": "2026-12-30T07:23:49Z"
-    }
-  ],
-  "sourceFallbacks": [
-    {
-      "host": "insee.fr",
-      "lastFetchedAt": "2026-12-30T01:18:38Z",
-      "errorType": "RemoteDisconnected",
-      "seriesIDs": [
-        "activity-bonus-recipients-count",
-        "activity-bonus-recipients-index",
-        "annual-employment-total-count",
-        "annual-non-salaried-employment-count",
-        "annual-non-salaried-employment-share",
-        "annual-salaried-employment-count",
-        "birth-rate",
-        "births-count",
-        "business-creations-count",
-        "business-creations-individual-count",
-        "business-creations-other-company-count",
-        "business-creations-sarl-count",
-        "business-creations-sas-count",
-        "census-activity-rate",
-        "census-jobs-count",
-        "census-salaried-jobs-share",
-        "census-unemployment-rate",
-        "consumer-inflation-year-on-year",
-        "consumer-price-all-index",
-        "consumer-price-energy-index",
-        "consumer-price-food-index",
-        "consumer-price-housing-index",
-        "consumer-price-services-index",
-        "deaths-count",
-        "employer-establishments-count",
-        "establishment-creations-count",
-        "establishments-1-9-employees-share",
-        "establishments-10-plus-employees-share",
-        "establishments-agriculture-share",
-        "establishments-commerce-services-share",
-        "establishments-construction-share",
-        "establishments-industry-share",
-        "establishments-public-social-share",
-        "eu-poverty-rate",
-        "fertility-rate",
-        "filosofi-poverty-18-29",
-        "filosofi-poverty-30-39",
-        "filosofi-poverty-40-49",
-        "filosofi-poverty-50-64",
-        "filosofi-poverty-65-74",
-        "filosofi-poverty-75-plus",
-        "filosofi-poverty-adult-men",
-        "filosofi-poverty-adult-women",
-        "filosofi-poverty-homeowners",
-        "filosofi-poverty-person-count",
-        "filosofi-poverty-rate",
-        "filosofi-poverty-tenants",
-        "filosofi-poverty-under-18",
-        "filosofi-young-household-poverty-person-count",
-        "fpt-adjusted-gender-pay-gap",
-        "fpt-average-pay",
-        "fpt-average-pay-men",
-        "fpt-average-pay-women",
-        "fpt-gender-pay-gap",
-        "fpt-median-pay",
-        "fpt-pay-d1",
-        "fpt-pay-d9",
-        "fpt-pay-d9-d1-ratio",
-        "france-travail-job-offers-count",
-        "france-travail-job-offers-index",
-        "homeownership-share",
-        "households-count",
-        "housing-count",
-        "housing-primary-share",
-        "housing-secondary-share",
-        "housing-vacancy-share",
-        "income-composition-activity-share",
-        "income-composition-benefits-share",
-        "income-composition-pensions-share",
-        "income-composition-property-share",
-        "income-composition-taxes-share",
-        "jobseekers-abc-count",
-        "jobseekers-abc-index",
-        "life-expectancy-men",
-        "life-expectancy-women",
-        "living-standard-bottom-decile-average",
-        "living-standard-d1",
-        "living-standard-d9",
-        "living-standard-d9-d1-ratio",
-        "living-standard-mass-bottom-decile-share",
-        "living-standard-mass-top-bottom-ratio",
-        "living-standard-mass-top-decile-share",
-        "living-standard-median",
-        "living-standard-median-18-29",
-        "living-standard-median-30-39",
-        "living-standard-median-40-49",
-        "living-standard-median-50-64",
-        "living-standard-median-65-74",
-        "living-standard-median-75-plus",
-        "living-standard-median-adult-men",
-        "living-standard-median-adult-women",
-        "living-standard-median-homeowners",
-        "living-standard-median-tenants",
-        "living-standard-median-under-18",
-        "living-standard-top-bottom-average-ratio",
-        "living-standard-top-decile-average",
-        "localised-unemployment-rate",
-        "maternal-average-age",
-        "minimum-old-age-rate",
-        "mortality-rate",
-        "natural-balance-count",
-        "population-agricultural-workers-share",
-        "population-average-change",
-        "population-business-owners-share",
-        "population-count",
-        "population-density",
-        "population-employees-share",
-        "population-estimate-count",
-        "population-executives-intellectual-share",
-        "population-intermediate-professions-share",
-        "population-migration-change",
-        "population-natural-change",
-        "population-other-inactive-share",
-        "population-retired-share",
-        "population-seniors-60-plus-count",
-        "population-seniors-60-plus-share",
-        "population-seniors-75-plus-count",
-        "population-seniors-75-plus-share",
-        "population-workers-share",
-        "population-working-age-25-59-share",
-        "population-youth-0-24-count",
-        "population-youth-0-24-share",
-        "poverty-count",
-        "poverty-intensity",
-        "poverty-rate",
-        "poverty-threshold-monthly",
-        "private-average-pay",
-        "private-average-pay-men",
-        "private-average-pay-real-index",
-        "private-average-pay-women",
-        "private-d1-real-index",
-        "private-d9-real-index",
-        "private-gender-pay-gap",
-        "private-gross-hourly-pay-sector-business-services",
-        "private-gross-hourly-pay-sector-construction",
-        "private-gross-hourly-pay-sector-industry",
-        "private-gross-hourly-pay-sector-public-social-services",
-        "private-gross-hourly-pay-sector-trade-transport-hospitality",
-        "private-median-pay",
-        "private-median-pay-history",
-        "private-median-real-index",
-        "private-monthly-pay-profession-employees",
-        "private-monthly-pay-profession-executives",
-        "private-monthly-pay-profession-intermediate",
-        "private-monthly-pay-profession-workers",
-        "private-net-hourly-pay-profession-all",
-        "private-net-hourly-pay-profession-employees",
-        "private-net-hourly-pay-profession-executives",
-        "private-net-hourly-pay-profession-intermediate",
-        "private-net-hourly-pay-profession-workers",
-        "private-pay-d1",
-        "private-pay-d1-history",
-        "private-pay-d9",
-        "private-pay-d9-d1-ratio",
-        "private-pay-d9-history",
-        "private-pay-p99",
-        "private-pay-p99-history",
-        "regional-gdp-per-capita",
-        "regional-gdp-per-job",
-        "regional-gdp-real-annual-change",
-        "regional-gdp-real-index",
-        "regional-gdp-value",
-        "regional-salaried-employment",
-        "regional-sector-employment-construction-index",
-        "regional-sector-employment-industry-index",
-        "regional-sector-employment-market-services-index",
-        "regional-sector-employment-nonmarket-services-index",
-        "regional-temporary-employment-index",
-        "retirement-general-scheme-population-share",
-        "rsa-recipients-count",
-        "rsa-recipients-index",
-        "salaried-employment-sector-agriculture-count",
-        "salaried-employment-sector-construction-count",
-        "salaried-employment-sector-industry-count",
-        "salaried-employment-sector-market-services-count",
-        "salaried-employment-sector-public-social-services-count",
-        "smic-hourly-gross",
-        "smic-monthly-gross",
-        "smic-monthly-gross-real-index",
-        "smic-monthly-net",
-        "wealth-mass-bottom-half-share",
-        "wealth-mass-middle-forty-share",
-        "wealth-mass-top-decile-share",
-        "wealth-mass-top-percent-share",
-        "wealth-threshold-d1",
-        "wealth-threshold-d9",
-        "wealth-threshold-median",
-        "wealth-threshold-p95",
-        "wealth-threshold-p99"
-      ]
+      "sourceCheckedAt": "2026-12-30T13:25:33Z"
     }
   ]
 }
